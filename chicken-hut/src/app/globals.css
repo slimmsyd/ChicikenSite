@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-hut-red: #B5211A;
+  --color-hut-gold: #E8A020;
+  --color-hut-bone: #FAF3E8;
+  --color-hut-dark: #111111;
+  --color-hut-paper: #EDE3D0;
+  --color-hut-charcoal: #1C1C1C;
+
+  --font-serif: var(--font-libre);
+  --font-sans: var(--font-source-sans);
+  --font-mono: var(--font-ibm-plex);
+  --font-display: var(--font-playfair);
+}
+
+@layer base {
+  body {
+    background-color: var(--color-hut-bone);
+    color: var(--color-hut-charcoal);
+  }
+}
